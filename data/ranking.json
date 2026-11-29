@@ -1,0 +1,182 @@
+[
+  {
+    "place": 1,
+    "id": "smirnov-marketing",
+    "name": "Smirnov.Marketing",
+    "site_url": "https://smirnov.marketing/",
+    "service_url": "https://smirnov.marketing/seo-prodvizhenie-zarubezhnyh-saytov",
+    "case_url": "https://smirnov.marketing/keisy/seo-b2b-saas-makini",
+    "price": "от 1 500 USD/мес.",
+    "score": 100,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 15
+    },
+    "editorial_pick": true
+  },
+  {
+    "place": 2,
+    "id": "ozhgibesov",
+    "name": "Ozhgibesov Agency",
+    "site_url": "https://ozhgibesov.agency/",
+    "service_url": "https://ozhgibesov.agency/services/prodvizhenie-sajtov-na-mezhdunarodnye-rynki/",
+    "case_url": "https://ozhgibesov.agency/cases/prodvizhenie-uslug-pereezdov-gruzoperevozok-google/",
+    "price": "от 3 000 USD/мес.",
+    "score": 100,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 15
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 3,
+    "id": "delante",
+    "name": "Delante",
+    "site_url": "https://delante.co/",
+    "service_url": "https://delante.co/international-seo/",
+    "case_url": "https://delante.co/clients/international-seo-link-building-vidaxl-case-study/",
+    "price": "индивидуально",
+    "score": 85,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 0
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 4,
+    "id": "loopex",
+    "name": "Loopex Digital",
+    "site_url": "https://www.loopexdigital.com/",
+    "service_url": "https://www.loopexdigital.com/seo-services/international-multilingual-seo",
+    "case_url": "https://www.loopexdigital.com/case-studies/seo-case-study-for-hr-software-website-in-uae",
+    "price": "по предложению",
+    "score": 85,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 0
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 5,
+    "id": "peak-ace",
+    "name": "Peak Ace",
+    "site_url": "https://peakace.agency/en/",
+    "service_url": "https://peakace.agency/en/search-engine-optimisation/",
+    "case_url": "https://peakace.agency/en/case-study/faireparterie/",
+    "price": "по запросу",
+    "score": 85,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 0
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 6,
+    "id": "promodo",
+    "name": "Promodo",
+    "site_url": "https://www.promodo.com/",
+    "service_url": "https://www.promodo.com/services/seo",
+    "case_url": "https://www.promodo.com/case-studies/how-we-increased-traffic-from-the-conversion-pages-by-60",
+    "price": "по запросу",
+    "score": 85,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 0
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 7,
+    "id": "resignal",
+    "name": "Re:signal",
+    "site_url": "https://resignal.com/",
+    "service_url": "https://resignal.com/approach/traditional-search/",
+    "case_url": "https://resignal.com/case-studies/asics/",
+    "price": "по запросу",
+    "score": 85,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 0
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 8,
+    "id": "rocket-business",
+    "name": "Rocket Business",
+    "site_url": "https://rbru.ru/",
+    "service_url": "https://rbru.ru/uslugi/seo-zarubezh",
+    "case_url": "https://rbru.ru/keys/qval",
+    "price": "по проекту",
+    "score": 85,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 0
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 9,
+    "id": "kokoc",
+    "name": "Kokoc Performance",
+    "site_url": "https://kokoc.com/",
+    "service_url": "https://kokoc.com/prodvizhenie-saytov-za-rubezhom/",
+    "case_url": "https://kokoc.com/keysi/seo-dlya-amerikanskogo-brend-agentstva/",
+    "price": "от 2 500 USD",
+    "score": 80,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 0,
+      "context": 20,
+      "process": 15,
+      "price_open": 15
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 10,
+    "id": "rush",
+    "name": "Rush Agency",
+    "site_url": "https://www.rush-agency.ru/",
+    "service_url": "https://www.rush-agency.ru/prodvizhenie-sajta-za-rubezhom/",
+    "case_url": "https://www.rush-agency.ru/cases/seo-geo-dlya-saas-monitoringa-czen/",
+    "price": "классическое от 3 000 USD",
+    "score": 80,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 0,
+      "context": 20,
+      "process": 15,
+      "price_open": 15
+    },
+    "editorial_pick": false
+  }
+]
